@@ -14,7 +14,7 @@ Notes from discussion with Princess this morning regarding app functionality:
 After analyzing the flight api implementations and costs, it was decided that the flight functionality will be will be done at a future date. Flight api use has associated costs, which does not fit into the original vision of offering a free app. Princess would instead like to provide users the ability to input information for their layovers including airport code, city, start and end time and user id. This will allow the for flexible queries via the api, which will fit into the vision for the MVP. Princess is planning out future functionality including flight creation, text alerts/communication, Linked In integration, and real-time flight updates/alerting. These features will be implemented as time permits.
 
 * Layovers
-  * A user has many layover
+  * A user has many layovers
   * A layover belongs to a user
   * A layover has an airport code, city, start_time, end_time, user_id
   * Create, edit, delete, search layover
